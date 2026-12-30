@@ -1,0 +1,50 @@
+{
+  "pack": {
+    "description": "BOX2 Lag Lens - see what slows your world down",
+    "min_format": [
+      101,
+      1
+    ],
+    "max_format": [
+      129,
+      0
+    ]
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "v26_2",
+        "min_format": [
+          107,
+          1
+        ],
+        "max_format": [
+          120,
+          0
+        ]
+      },
+      {
+        "directory": "v26_3",
+        "min_format": [
+          121,
+          0
+        ],
+        "max_format": [
+          121,
+          99
+        ]
+      },
+      {
+        "directory": "v26_4",
+        "min_format": [
+          122,
+          0
+        ],
+        "max_format": [
+          129,
+          0
+        ]
+      }
+    ]
+  }
+}

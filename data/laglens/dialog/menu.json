@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Lag Lens",
+  "columns": 1,
+  "pause": false,
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 240,
+      "contents": "Only counts what is loaded right now. Stay where it lags, then scan."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Scan the world",
+      "tooltip": "Count every loaded entity",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function laglens:scan"
+      }
+    },
+    {
+      "label": "Tick time",
+      "tooltip": "Vanilla numbers, 50 ms or less is good",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "tick query"
+      }
+    },
+    {
+      "label": "Remove dropped items...",
+      "tooltip": "Asks for confirmation first",
+      "width": 200,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "laglens:confirm"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": {
+      "translate": "gui.done"
+    },
+    "width": 200
+  }
+}

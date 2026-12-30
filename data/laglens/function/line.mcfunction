@@ -1,0 +1,1 @@
+$tellraw @s {"text":"","click_event":{"action":"run_command","command":"/function laglens:find {id:$(id)}"},"extra":[ {"text": "  $(n)  ", "color": "yellow"}, {"translate": "entity.minecraft.$(id)", "color": "white"}, {"text": "  [find]", "color": "aqua"}]}
