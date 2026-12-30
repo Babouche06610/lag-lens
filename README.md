@@ -2,7 +2,7 @@
 
 ![Lag Lens](assets/banner.png)
 
-[**Download BOX2_Lag_Lens_v0.1.zip**](https://github.com/Babouche06610/lag-lens/releases/latest/download/BOX2_Lag_Lens_v0.1.zip) · [Discord](https://discord.gg/box2studio)
+[**Download BOX2_Lag_Lens_v0.1.zip**](https://github.com/Babouche06610/lag-lens/raw/main/download/BOX2_Lag_Lens_v0.1.zip) · [Discord](https://discord.gg/box2studio)
 
 Your world lags and you do not know why. Lag Lens counts everything that is loaded, shows the eight biggest groups, and tells you where they are.
 
